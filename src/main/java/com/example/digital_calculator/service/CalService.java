@@ -163,21 +163,6 @@ public class CalService {
         }
         return true;
     }
-//    public List<Long> primeFactor(long n){
-//        List<Long> list = new ArrayList<>();
-//        if(n == 0){
-//            return list;
-//        }
-//        for(int i=2;i<=n/2;i++){
-//            if(n%i==0){
-//                String isPrime = prime(i);
-//                if(isPrime == "Prime Number"){
-//                    list.add((long)i);
-//                }
-//            }
-//        }
-//        return list;
-//    }
     public boolean isPerfect(long a){
         int sum = 0;
         for(int i=1;i<=a/2;i++){

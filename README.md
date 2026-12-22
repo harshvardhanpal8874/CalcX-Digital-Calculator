@@ -25,7 +25,7 @@ and is containerized using Docker.
 # Technology Stack
 
 ### Backend
- - Java 26
+ - Java 21 (compiler target; developed using JDK 26)
  - Spring Boot
  - Spring Web(REST APIs)
  - Maven

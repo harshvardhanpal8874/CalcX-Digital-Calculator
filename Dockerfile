@@ -1,5 +1,5 @@
 
-FROM eclipse-temurin:26-jre
+FROM eclipse-temurin:21-jre
 
 WORKDIR /app
 
